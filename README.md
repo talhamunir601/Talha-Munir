@@ -1,2 +1,2 @@
 # Talha-Munir
-Shopify Tst Task
+Shopify Test Task
